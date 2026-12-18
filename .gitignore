@@ -1,0 +1,27 @@
+# Environment & Secrets 
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python & Django
+env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+backend/staticfiles/
+backend/media/
+
+# Next.js & Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
